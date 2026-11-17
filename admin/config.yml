@@ -1,0 +1,245 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+#
+# Settings for the admin page (Sveltia CMS).
+#
+# The site lives in the GitHub repository named on the "repo" line and is
+# published at https://psclab-cmd.github.io/. Editors need write access to it.
+
+backend:
+  name: github
+  repo: psclab-cmd/psclab-cmd.github.io
+  branch: main
+
+# The published site, used for the "view site" link in the editor.
+site_url: https://psclab-cmd.github.io/
+
+# Where uploaded pictures are kept in the repository, and the path the site uses for them.
+media_folder: /assets/img/uploads
+public_folder: /assets/img/uploads
+
+# Large photos are shrunk automatically when they are uploaded.
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 1800
+          height: 1800
+
+# The content is plain data, so the side-by-side preview is switched off.
+editor:
+  preview: false
+
+collections:
+  - name: news
+    label: News
+    label_singular: News item
+    icon: newspaper
+    description: Lab news and milestones. The three newest items also appear on the home page.
+    file: /data/news.json
+    identifier_field: title
+    summary: "{{date}} | {{title}}"
+    sortable_fields:
+      - title
+      - { field: date, default_sort: desc }
+    fields:
+      - name: date
+        label: Date
+        widget: datetime
+        type: date
+      - name: title
+        label: Headline
+        hint: A short headline. It is shown on the home page.
+      - name: text
+        label: Text
+        widget: text
+        hint: One or two sentences.
+
+  - name: publications
+    label: Publications
+    label_singular: Publication
+    icon: article
+    description: All papers. The site groups them by year automatically.
+    file: /data/publications.json
+    identifier_field: title
+    summary: "{{year}} | {{journal}} | {{title}}"
+    sortable_fields:
+      - title
+      - journal
+      - { field: year, default_sort: desc }
+    view_groups:
+      - label: Year
+        field: year
+    fields:
+      - name: title
+        label: Title
+        widget: text
+        hint: "Optional formatting: &lt;i&gt;text&lt;/i&gt; for italics, &lt;sub&gt;2&lt;/sub&gt; for subscript and &lt;sup&gt;18&lt;/sup&gt; for superscript."
+      - name: journal
+        label: Journal
+      - name: year
+        label: Year
+        pattern: ['^(19|20)\d{2}$', 'Please enter a four-digit year, for example 2026']
+      - name: authors
+        label: Authors
+        widget: text
+        hint: The full author list as in the citation, separated by commas.
+      - name: url
+        label: Link to the paper
+        required: false
+        hint: "The DOI link is best, for example https://doi.org/10.1016/j.cell.2025.09.010"
+      - name: selected
+        label: Selected publication
+        widget: boolean
+        default: false
+        required: false
+        hint: Selected papers are shown at the top of the Publications page. The three newest also appear on the home page.
+      - name: note
+        label: Small label
+        required: false
+        hint: Optional. Shown next to the journal name, for example Review.
+
+  - name: members
+    label: Members
+    label_singular: Member
+    icon: group
+    description: Current lab members. They appear on the People page in the order shown here.
+    file: /data/members.json
+    identifier_field: name
+    summary: "{{name}} | {{role}}"
+    media_folder: /assets/img/people
+    public_folder: /assets/img/people
+    fields:
+      - name: name
+        label: Name
+        hint: "Degrees can be added after the name, for example: Gildong Hong, Ph.D."
+      - name: nameLocal
+        label: Name in Korean
+        required: false
+        hint: Optional. Shown in small type under the name.
+      - name: role
+        label: Position
+        hint: "For example: Postdoctoral Researcher, Ph.D. Student, Researcher, Lab Manager"
+      - name: photo
+        label: Photo
+        widget: image
+        required: false
+        hint: An upright (portrait) photo works best. Initials are shown when this is empty.
+      - name: email
+        label: Email
+        required: false
+      - name: link
+        label: Profile link
+        required: false
+        hint: Optional, for example a Google Scholar or ORCID page.
+
+  - name: alumni
+    label: Alumni
+    label_singular: Former member
+    icon: school
+    description: Former lab members, listed on the People page in the order shown here.
+    file: /data/alumni.json
+    identifier_field: name
+    summary: "{{name}} | {{note}}"
+    fields:
+      - name: name
+        label: Name
+      - name: note
+        label: Note
+        required: false
+        hint: "For example: Ph.D. 2025 · Now at Institution Name"
+
+  - name: photos
+    label: Photos
+    label_singular: Album
+    icon: photo_library
+    description: Photo albums. The site groups them by year automatically.
+    file: /data/photos.json
+    identifier_field: title
+    summary: "{{date}} | {{title}}"
+    media_folder: /assets/img/photos
+    public_folder: /assets/img/photos
+    sortable_fields:
+      - title
+      - { field: date, default_sort: desc }
+    fields:
+      - name: title
+        label: Title
+      - name: date
+        label: Date
+        widget: datetime
+        type: date
+        hint: For an event that lasted several days, choose the first day.
+      - name: dateLabel
+        label: Date text
+        required: false
+        hint: "Optional. Replaces the date shown on the site, for example: Oct 30 – Nov 01 · 2026"
+      - name: images
+        label: Photos
+        widget: image
+        multiple: true
+        required: false
+        hint: Several photos become a small slideshow.
+
+singletons:
+  - name: pi
+    label: Principal Investigator
+    icon: person
+    file: /data/pi.json
+    media_folder: /assets/img/people
+    public_folder: /assets/img/people
+    fields:
+      - name: name
+        label: Name
+        hint: "Degrees can be added after the name, for example: Chanwook Park, M.D., Ph.D."
+      - name: nameLocal
+        label: Name in Korean
+        required: false
+        hint: Optional. Shown in small type under the name.
+      - name: role
+        label: Heading
+        default: Principal Investigator
+      - name: title
+        label: Position and affiliation
+        required: false
+      - name: interests
+        label: Research interests
+        required: false
+      - name: bio
+        label: Short biography
+        widget: text
+        required: false
+      - name: photo
+        label: Photo
+        widget: image
+        required: false
+      - name: email
+        label: Email
+        required: false
+      - name: links
+        label: Links
+        widget: list
+        required: false
+        summary: "{{label}}"
+        fields:
+          - name: label
+            label: Text
+          - name: url
+            label: Address
+
+  - name: settings
+    label: Site settings
+    icon: settings
+    file: /data/settings.json
+    fields:
+      - name: contactEmail
+        label: Contact email
+        hint: Shown on the Join us page.
+      - name: highlightAuthors
+        label: Names shown in bold in author lists
+        widget: list
+        required: false
+        hint: Write each name exactly as it appears in the author lists, usually the principal investigator.

@@ -1,0 +1,20 @@
+{
+  "name": "Chanwook Park",
+  "nameLocal": "박찬욱",
+  "role": "Principal Investigator",
+  "title": "Professor, Department of Physiology, Yonsei University College of Medicine",
+  "interests": "Parkinson's disease · Multiple system atrophy · Cell therapy · Neurodegeneration",
+  "bio": "",
+  "photo": "/assets/img/people/chanwook-park.jpg",
+  "email": "cwp89@yuhs.ac",
+  "links": [
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-0208-5189"
+    },
+    {
+      "label": "Yonsei research profile",
+      "url": "https://ir.ymlib.yonsei.ac.kr/researcher-profile?ep=7283"
+    }
+  ]
+}

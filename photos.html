@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photos | PSCLAB</title>
+  <meta name="description" content="Photos from conferences, celebrations and everyday life in the lab.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Photos | PSCLAB">
+  <meta property="og:description" content="Photos from conferences, celebrations and everyday life in the lab.">
+  <meta name="theme-color" content="#f5f4ef">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="PSCLAB, home">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8V4.4M15.5 14l3.3 1.9M8.5 14l-3.3 1.9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="4.3" fill="currentColor"/><circle cx="12" cy="3.2" r="1.7" fill="currentColor"/><circle cx="20" cy="16.7" r="1.7" fill="currentColor"/><circle cx="4" cy="16.7" r="1.7" fill="currentColor"/><circle class="dot" cx="12" cy="12" r="1.5"/></svg>
+        <span><b>PSC</b>LAB</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="research.html">Research</a>
+        <a href="people.html">People</a>
+        <a href="publications.html">Publications</a>
+        <a href="news.html">News</a>
+        <a href="photos.html" aria-current="page">Photos</a>
+        <a class="btn btn-outline" href="join.html">Join us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container enter">
+        <span class="eyebrow">Photos</span>
+        <h1>Moments from <em>the lab</em></h1>
+        <p class="lead">Conferences, celebrations and everyday moments from in and around the lab.</p>
+      </div>
+    </section>
+
+    <!-- The albums below come from data/photos.json (edited on the admin page). Image files go in assets/img/photos/. -->
+    <div class="container group">
+      <div data-photos></div>
+      <noscript><p class="notice">Please enable JavaScript to see the photo gallery.</p></noscript>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">PSCLAB</p>
+        <p>Parkinson's Disease &amp; Cell Therapy Research</p>
+      </div>
+      <div>
+        <p>Department of Physiology · Yonsei University College of Medicine</p>
+        <p>50-1 Yonsei-ro, Seodaemun-gu, Seoul 03722, Republic of Korea</p>
+      </div>
+      <p>© <span data-year>2026</span> PSCLAB &middot; <a href="admin/">Admin</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
