@@ -62,5 +62,13 @@
     "photo": "/assets/img/people/namhee-wang.jpg",
     "email": "",
     "link": ""
+  },
+  {
+    "name": "Nakye Oh",
+    "nameLocal": "오나경",
+    "role": "RESEARCHER",
+    "photo": "/assets/img/people/nakye-oh.webp",
+    "email": "nakyeong@psclab.org",
+    "link": ""
   }
 ]
