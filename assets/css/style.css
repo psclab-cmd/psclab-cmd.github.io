@@ -580,3 +580,7 @@ dialog.viewer::backdrop { background: rgba(8, 12, 22, .93); }
 }
 
 .biography > p { max-width: 75ch; color: var(--muted); line-height: 1.7; } .biography h3 { font-family: var(--font-display); font-size: 1.05rem; color: var(--accent); margin: 2rem 0 .7rem; } .biography ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); } .biography li { color: var(--ink); line-height: 1.65; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+/* Hide News across all pages */
+.site-nav a[href="news.html"] {
+  display: none !important;
+}
