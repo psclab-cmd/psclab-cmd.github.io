@@ -426,7 +426,7 @@ a.pub-row:hover .arrow { transform: translate(3px, -3px); }
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   transition: transform .4s var(--ease), box-shadow .4s var(--ease), border-color .4s;
 }
-a.pub-card:hover { transform: translateY(-4px); border-color: transparent; box-shadow: 0 28px 50px -34px rgba(18, 26, 43, .45); }
+.pub-card:hover { { transform: translateY(-4px); border-color: transparent; box-shadow: 0 28px 50px -34px rgba(18, 26, 43, .45); }
 .pub-card h3 { font-size: 1.08rem; font-weight: 600; line-height: 1.42; letter-spacing: -.015em; text-wrap: pretty; }
 .pub-card .meta { margin-top: auto; padding-top: 22px; font-size: .8125rem; color: var(--muted); }
 .journal {
