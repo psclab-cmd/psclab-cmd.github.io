@@ -6,7 +6,7 @@
     "authors": "Chan Wook Park, Yurim Choi, Hye Sun Lee, Seong Ho Jeong, Phil Hyu Lee, Yun Joong Kim, Young H. Sohn, Jeyeon Lee, Seok Jong Chung",
     "url": "https://doi.org/10.1093/brain/awag264",
     "selected": false,
-    "note": ""
+    "note": "First author"
   },
   {
     "title": "Dissecting divergent outcomes in stem cell-derived dopamine cell therapy trials for Parkinson's disease.",
@@ -15,7 +15,7 @@
     "authors": "Chan Wook Park, Sanghyun Park, Seok Jong Chung, Phil Hyu Lee, Dong-Wook Kim",
     "url": "https://doi.org/10.1016/j.stem.2026.07.002",
     "selected": true,
-    "note": ""
+    "note": "First author"
   },
   {
     "title": "Association of Olfactory Loss With Cognition Is Mediated by Striatal Dopamine Loss and Cerebral Perfusion in Parkinson's Disease.",
@@ -51,7 +51,7 @@
     "authors": "Chan Wook Park, Su Hong Kim, Phil Hyu Lee, Yun Joong Kim, Young H. Sohn, Yong Jeong, Seok Jong Chung",
     "url": "https://doi.org/10.14802/jmd.25231",
     "selected": false,
-    "note": ""
+    "note": "First author"
   },
   {
     "title": "Visuospatial dysfunction indicates an increased risk of rapid dementia conversion in Parkinson's disease.",
@@ -60,7 +60,7 @@
     "authors": "Chan Wook Park, Youngseok Choi, Yeeun Sun, Hye Sun Lee, Phil Hyu Lee, Yun Joong Kim, Young H. Sohn, Jeyeon Lee, Seok Jong Chung",
     "url": "https://doi.org/10.1002/alz.71130",
     "selected": false,
-    "note": ""
+    "note": "Co-first author"
   },
   {
     "title": "Phase 1/2a clinical trial of hESC-derived dopamine progenitors in Parkinson's disease.",
@@ -69,7 +69,7 @@
     "authors": "Jin Woo Chang, Han Kyu Na, Kyung Won Chang, Chan Wook Park, Do-Hun Kim, Sanghyun Park, Chul-Yong Park, Jang Hyeon Eom, Seung Taek Nam, Ki-Sang Jo, Mi-Young Jo, Sung Kyoung Choi, Hye-Jin Hur, Sarang Kim, Minseok Kim, Dae-Sung Kim, Dong-Youn Hwang, Myoung Soo Kim, Inkyung Jung, Jongwan Kim, Myung Soo Cho, Phil Hyu Lee, Dong-Wook Kim",
     "url": "https://doi.org/10.1016/j.cell.2025.09.010",
     "selected": true,
-    "note": ""
+    "note": "Co-first author"
   },
   {
     "title": "Association of Striatal Dopaminergic Depletion and Cerebral Perfusion With Cognition in Brain-First and Body-First Parkinson's Disease.",
@@ -123,7 +123,7 @@
     "authors": "Sanghyun Park, Chan Wook Park, Jang Hyeon Eom, Mi-Young Jo, Hye-Jin Hur, Sung Kyoung Choi, Jae Souk Lee, Seung Taek Nam, Ki-Sang Jo, Young Woo Oh, Jungil Lee, Sieun Kim, Do-Hun Kim, Chul-Yong Park, Su Jin Kim, Ho-Young Lee, Myung Soo Cho, Dae-Sung Kim, Dong-Wook Kim",
     "url": "https://doi.org/10.1016/j.stem.2023.11.009",
     "selected": true,
-    "note": ""
+    "note": "Co-first author"
   },
   {
     "title": "Is the cingulate island sign a marker for early dementia conversion in Parkinson's disease?",
@@ -159,7 +159,7 @@
     "authors": "Yae Ji Kim, Chan Wook Park, Hye Won Shin, Hye Sun Lee, Yun Joong Kim, Mijin Yun, Phil Hyu Lee, Young H. Sohn, Yong Jeong, Seok Jong Chung",
     "url": "https://doi.org/10.1016/j.parkreldis.2022.08.005",
     "selected": false,
-    "note": ""
+    "note": "Co-first author"
   },
   {
     "title": "Trophoblast glycoprotein is a new candidate gene for Parkinson's disease.",
@@ -179,6 +179,7 @@
     "selected": false,
     "note": ""
   },
+  {"title": "A Case of Abnormal Postures in the Left Extremities after Pontine Hemorrhage: Dystonia or Pseudodystonia?", "journal": "Journal of Movement Disorders", "year": "2020", "authors": "Chan Wook Park, Seok Jong Chung, Young H. Sohn, Phil Hyu Lee", "url": "https://doi.org/10.14802/jmd.19074", "selected": false, "note": "First author"},
   {
     "title": "First Molecular Diagnosis of a Patient with Unverricht-Lundborg Disease in Korea.",
     "journal": "Yonsei Medical Journal",
